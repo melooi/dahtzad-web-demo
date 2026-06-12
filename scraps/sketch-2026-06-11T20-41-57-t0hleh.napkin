@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "created": "2026-06-11T20:41:57.720Z",
+  "modified": "2026-06-12T10:58:43.882Z",
+  "objects": [
+    {
+      "id": "8e0tavnpi",
+      "type": "text",
+      "x": 311.5,
+      "y": 80.5,
+      "data": {
+        "content": "https://www.barjil.com/product/premium-dried-pear-slices\n\n",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 148,
+      "height": 104
+    },
+    {
+      "id": "1ndzai1o4",
+      "type": "text",
+      "x": 511.5,
+      "y": 100,
+      "data": {
+        "content": "https://hajibadoomi.com/grade-one-sweet-ajil",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 148,
+      "height": 63
+    },
+    {
+      "id": "xp1x1g0hn",
+      "type": "text",
+      "x": 283.5,
+      "y": 216,
+      "data": {
+        "content": "https://khordadrokh.ir/product/%d9%be%da%a9-%d9%85%d8%ae%d9%84%d9%88%d8%b7-%d9%84%d9%88%da%a9%d8%b3-%d9%85%db%8c%d9%88%d9%87-%d9%87%d8%a7%db%8c-%d8%b4%db%8c%d8%b1%db%8c%d9%86-%d8%ae%d8%b1%d8%af%d8%a7%d8%af%d8%b1%d8%ae/\n",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 150,
+      "height": 354
+    },
+    {
+      "id": "5y06z6xsm",
+      "type": "stroke",
+      "x": 0,
+      "y": 0,
+      "data": {
+        "points": [
+          {
+            "x": 717,
+            "y": 323
+          },
+          {
+            "x": 716,
+            "y": 323
+          }
+        ],
+        "color": "#8B2500",
+        "size": 2
+      }
+    },
+    {
+      "id": "x9ysp0roa",
+      "type": "text",
+      "x": 512.5,
+      "y": 219,
+      "data": {
+        "content": "https://www.digikala.com/product/dkp-18326944/%D8%A2%D8%AC%DB%8C%D9%84-%D9%85%D8%AE%D9%84%D9%88%D8%B7-5-%D9%85%D8%BA%D8%B2-%D8%A8%D8%B1%D8%B4%D8%AA%D9%87-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-1000-%DA%AF%D8%B1%D9%85/?variant_id=64133753",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 150,
+      "height": 354
+    },
+    {
+      "id": "26fa5a3bl",
+      "type": "text",
+      "x": 711.5,
+      "y": 227,
+      "data": {
+        "content": "https://janebi.com/product/xiaomi-mjzxb02wcgel-pen",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 150,
+      "height": 63
+    }
+  ]
+}
